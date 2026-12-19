@@ -1,0 +1,22 @@
+{
+  "name": "nightjar-source-audit",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/core": "6.2.4",
+    "@knolo/mcp": "0.2.4",
+    "@knolo/tools": "0.2.2",
+    "@modelcontextprotocol/client": "2.6.0"
+  },
+  "license": "Apache-2.0",
+  "scripts": {
+    "start": "node demo.mjs",
+    "predict": "node demo.mjs --predict",
+    "test": "node --test lineage.test.mjs receipts.test.mjs demo.test.mjs grade.test.mjs"
+  }
+}

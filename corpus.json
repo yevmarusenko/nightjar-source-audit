@@ -1,0 +1,21 @@
+{
+  "documents": {
+    "report-radio": "Fictional report. The evening radio bulletin reports a nightjar call at Larkfen.",
+    "report-diary": "Fictional report. The park diary records a nightjar calling at Larkfen.",
+    "report-atlas": "Fictional report. The sound atlas marks Larkfen for an evening nightjar call.",
+    "report-library": "Fictional report. The listening library lists a recording of a nightjar at Larkfen.",
+    "report-gazette": "Fictional report. The Larkfen Gazette reports a nightjar heard at dusk.",
+    "report-club": "Fictional report. The field club lists a nightjar among the sounds heard at Larkfen.",
+    "log-relay": "Fictional audit relayledger. One field recording was syndicated to six outlets.\nEach row lists every required original recording.\n\nreport-radio = reed\nreport-diary = reed\nreport-atlas = reed\nreport-library = reed\nreport-gazette = reed\nreport-club = reed",
+    "log-choir": "Fictional audit choirledger. Six recordists each supplied a different recording.\nEach row lists every required original recording.\n\nreport-radio = reed\nreport-diary = oak\nreport-atlas = moss\nreport-library = ivy\nreport-gazette = fern\nreport-club = birch",
+    "log-weave": "Fictional audit weaveledger. Each outlet requires both recordings in its pair to support the report.\nEach row lists every required original recording.\n\nreport-radio = reed + oak\nreport-diary = oak + moss\nreport-atlas = moss + reed\nreport-library = reed + oak\nreport-gazette = oak + moss\nreport-club = moss + reed",
+    "log-gap": "Fictional audit gapledger. The field club did not file a source record. Its origin is unknown.\nEach row lists every required original recording.\n\nreport-radio = reed\nreport-diary = reed\nreport-atlas = reed\nreport-library = reed\nreport-gazette = reed"
+  },
+  "queries": {
+    "reports": "nightjar",
+    "relay": "relayledger",
+    "choir": "choirledger",
+    "weave": "weaveledger",
+    "gap": "gapledger"
+  }
+}

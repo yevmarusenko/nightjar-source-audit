@@ -1,0 +1,4 @@
+*.v5 binary
+*.json text eol=lf
+*.mjs text eol=lf
+*.md text eol=lf
